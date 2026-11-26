@@ -20,7 +20,7 @@
 <body>
 <main>
 <h1>Privacy Policy — Show Your Move</h1>
-<p><em>Last updated: 16 November 2026</em></p>
+<p><em>Last updated: 26 November 2026</em></p>
 <p>Show Your Move ("the app") turns a recorded run into a poster. This policy explains what the app does with your data.</p>
 <p><strong>Developer:</strong> Mikalai Malyhin<br />
 <strong>Contact:</strong> nikappservices@gmail.com</p>
@@ -28,7 +28,8 @@
 <ul>
 <li>The app has no accounts, no analytics and no advertising.</li>
 <li>Your activity files, photos and posters stay on your device.</li>
-<li>The app contacts the internet only for two optional features, described below, and for subscriptions if you buy one.</li>
+<li>The app contacts the internet only for optional features, described below, and for subscriptions if you buy one.</li>
+<li>If you choose to connect Strava, the app reads your activities from your own Strava account, only to the extent you allow.</li>
 </ul>
 <h2>Data stored on your device</h2>
 <ul>
@@ -47,13 +48,24 @@ the app deletes its files; uninstalling the app deletes everything.</p>
    the track itself, your name or any identifier.</li>
 <li><strong>Peak names.</strong> To find the names of summits on your route, the app sends the approximate coordinates of the
    detected high points (rounded to about 100 m) to the OpenStreetMap Overpass API. The track itself is not sent.</li>
+<li><strong>Strava import (optional).</strong> If you tap "Connect with Strava", you sign in on Strava's own page and allow the app
+   to read your activities (permission <code>read</code> and <code>activity:read_all</code>, which includes your private activities).
+   The app then downloads the list of your recent activities and, for the one you pick, its route, elevation, time,
+   heart rate and cadence, and turns it into a poster exactly as if you had imported a file. Strava data is used only
+   to make your poster, is shown only to you, and is not shared with anyone else by the app. Your Strava sign-in tokens
+   are stored in your device's secure storage. Because the exchange of the Strava authorization code requires a secret
+   key, it goes through a small relay function hosted on Supabase; it passes the code and tokens to and from Strava and
+   does not store or log them. You can disconnect at any time with "Disconnect" in the app, which also revokes the
+   app's access at Strava, or in your Strava settings under My Apps. Uninstalling the app deletes the tokens and every
+   imported activity. See the <a href="https://www.strava.com/legal/privacy">Strava privacy policy</a> and
+   <a href="https://supabase.com/privacy">Supabase</a>.</li>
 </ol>
 <p>These services are operated by third parties and may log requests under their own policies:
 <a href="https://aws.amazon.com/privacy/">Amazon Web Services</a>, <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap</a>
-and the operators of the public Overpass servers.</p>
+the operators of the public Overpass servers, and, if you use the Strava import, Strava and Supabase.</p>
 <h2>Permissions</h2>
 <ul>
-<li><strong>Internet:</strong> for the two features above and for purchases.</li>
+<li><strong>Internet:</strong> for the features above and for purchases.</li>
 <li><strong>Storage (Android 12 and older only):</strong> to save the finished poster to your gallery.</li>
 </ul>
 <p>The app does not ask for access to your photo library. A background photo is chosen in the system photo picker,
@@ -66,7 +78,8 @@ country and currency of the store). It does not receive your name, email address
 <a href="https://www.revenuecat.com/privacy">RevenueCat privacy policy</a>.</p>
 <h2>Sharing</h2>
 <p>When you tap Share or Save, the poster image is passed to the app or gallery you choose. What happens next is
-governed by that app.</p>
+governed by that app. If the poster was made from a Strava activity, sharing it is your own decision; the app never
+posts or writes anything to Strava.</p>
 <h2>Children</h2>
 <p>The app is not directed at children under 13 and does not knowingly collect personal data from them.</p>
 <h2>Changes</h2>
