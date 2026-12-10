@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Show Your Move: turn your workout into a poster</title>
+<meta name="description" content="Show Your Move turns a workout into a poster: your route, your numbers and the mountain you climbed.">
+<!-- temporary preview: keep out of search engines -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0}
+a{color:#4e5e50}a:hover{color:#20231f}
+a:focus-visible,button:focus-visible{outline:3px solid #d2ff45;outline-offset:3px}
+header a:hover,footer a:hover{opacity:.8}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}header{transition:none!important}}
+</style>
+</head>
+<body>
+<div style="font-family: 'DM Sans', system-ui, sans-serif; background: #f3f1e9; color: #20231f; overflow-x: clip">
+
+<header id="hero" style="background: #4a5341; color: #fbfaf5; transition: background .5s">
+<nav aria-label="Main" style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px">
+<a href="#top" id="top" style="display: flex; align-items: center; gap: 12px; min-height: 44px; color: inherit; text-decoration: none; font-size: 18px; font-weight: 700"><img src="img/icon.png" alt="" style="width: 40px; height: 40px; border-radius: 10px">Show Your Move</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; font-size: 16px">
+<a href="#examples" style="color: inherit; text-decoration: none; line-height: 44px">Examples</a>
+<a href="#story" style="color: inherit; text-decoration: none; line-height: 44px">My story</a>
+<a href="#how" style="color: inherit; text-decoration: none; line-height: 44px">How it works</a>
+<a href="#price" style="color: inherit; text-decoration: none; line-height: 44px">Price</a>
+</div>
+</nav>
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; padding-top: 40px; padding-bottom: 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 72px">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<h1 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(48px, 7vw, 88px); line-height: 1; letter-spacing: -0.02em; text-wrap: balance">Your run deserves better than a screenshot.</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; max-width: 30em">Show Your Move turns a workout into a poster: your route, your numbers and the mountain you climbed. Pick a look, share it, done.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px"><a href="#get" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; border-radius: 26px; background: #d2ff45; color: #20231f; font-size: 17px; font-weight: 700; text-decoration: none">Get the app</a><a href="#story" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; border-radius: 26px; border: 1px solid currentColor; color: inherit; font-size: 17px; font-weight: 500; text-decoration: none">Why I made it</a></div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px; align-items: center">
+<img id="heroImg" src="img/olive.jpg" alt="Olive Grove poster of a mountain loop with an elevation profile" style="width: 100%; max-width: 460px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block; box-shadow: 0 24px 60px rgba(0,0,0,.35)">
+<div role="group" aria-label="Change the look of this run" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px">
+<button type="button" data-look="0" aria-pressed="true" style="min-height: 44px; padding: 0 20px; border-radius: 22px; border: 1px solid #fbfaf5; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; background: #fbfaf5; color: #20231f">Olive Grove</button><button type="button" data-look="1" aria-pressed="false" style="min-height: 44px; padding: 0 20px; border-radius: 22px; border: 1px solid #fbfaf5; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; background: transparent; color: #fbfaf5">Alpine 3D</button><button type="button" data-look="2" aria-pressed="false" style="min-height: 44px; padding: 0 20px; border-radius: 22px; border: 1px solid #fbfaf5; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; background: transparent; color: #fbfaf5">Sunset</button>
+</div>
+<p style="margin: 0; font-size: 16px">Same run, three looks. Try them.</p>
+</div>
+</div>
+</header>
+
+<main>
+<section id="examples" style="padding: 112px 0">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; align-items: end; gap: 20px 72px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance; flex: 1 1 420px">A Sunday 10K, the usual way and three others</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; flex: 1 1 380px; min-width: 0; color: #565a50">You already have the numbers. An app saved them on a white screen, next to a small map. Here is what the same ten kilometres can look like.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<figure style="margin: 0; flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="width: 100%; aspect-ratio: 4 / 5; box-sizing: border-box; background: #ffffff; border: 1px solid #dfddd3; border-radius: 6px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; font-family: system-ui, sans-serif">
+<div style="font-size: 18px; font-weight: 600">Sunday run</div>
+<div style="background: #eceeec; border-radius: 4px; height: 38%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 270 240" aria-hidden="true" style="width: 55%; height: 80%"><path d="M20 210V60H110V105H165V15H250V165H205V232H105V210Z" fill="none" stroke="#6d726c" stroke-width="5" stroke-linejoin="round"/></svg></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; font-size: 15px"><div>Distance<br><strong>10.13 km</strong></div><div>Time<br><strong>52:19</strong></div><div>Pace<br><strong>5:10 /km</strong></div><div>Cadence<br><strong>176 spm</strong></div></div>
+</div>
+<figcaption style="font-size: 16px; line-height: 1.5"><strong>The screenshot</strong><br>Accurate. Nobody stops scrolling.</figcaption>
+</figure>
+<figure style="margin: 0; flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<img src="img/club.jpg" alt="Run club poster: green route on black above a lime panel reading Sunday 10K" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block">
+<figcaption style="font-size: 16px; line-height: 1.5"><strong>Run club</strong><br>Loud, for the day you feel fast.</figcaption>
+</figure>
+<figure style="margin: 0; flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<img src="img/grid.jpg" alt="Night grid poster: glowing route over a dark city grid" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block">
+<figcaption style="font-size: 16px; line-height: 1.5"><strong>Night grid</strong><br>Streets after dark.</figcaption>
+</figure>
+<figure style="margin: 0; flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<img src="img/minimal.jpg" alt="Minimal poster: thin peach route and four numbers on black" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block">
+<figcaption style="font-size: 16px; line-height: 1.5"><strong>Minimal</strong><br>The route and four numbers.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section style="background: #262925; color: #fbfaf5">
+<div style="display: flex; flex-wrap: wrap; align-items: stretch">
+<img src="img/relief.jpg" alt="3D view of forested mountains with a yellow race route and five marked peaks" style="flex: 1 1 480px; min-width: 0; width: 100%; max-height: 860px; object-fit: cover; display: block">
+<div style="flex: 1 1 480px; min-width: 0; box-sizing: border-box; padding: 88px max(24px, 5vw); display: flex; flex-direction: column; justify-content: center; gap: 28px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">This one is mine. It took fifteen hours.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 34em">UltraKotlina 100, from Kowary to Szklarska Poręba, October 2026. When you finish, all you have is a thin line on a flat map, and it says nothing about what the day felt like.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 34em">Relief 3D puts the line back on the mountain. The app builds the real terrain around your track. Turn it with a finger, choose dawn, day, sunset or night, and mark the peaks you crossed.</p>
+<dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 20px 48px">
+<div><dt style="font-size: 16px; color: #d7ddd2">Distance</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 44px; white-space: nowrap">109.3 km</dd></div>
+<div><dt style="font-size: 16px; color: #d7ddd2">Climbing</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 44px; white-space: nowrap">3,476 m</dd></div>
+<div><dt style="font-size: 16px; color: #d7ddd2">Time</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 44px; white-space: nowrap">15:07:10</dd></div>
+</dl>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #b9bdb4">Map data © OpenStreetMap contributors. Terrain: Mapterhorn, Copernicus, Terrain Tiles, ESA WorldCover © ESA 2021.</p>
+</div>
+</div>
+</section>
+
+<section id="story" style="padding: 112px 0">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 56px 88px; align-items: flex-start">
+<img src="img/race.jpg" alt="Poster of a 109 km mountain race with its route and peaks" style="flex: 1 1 340px; min-width: 0; width: 100%; max-width: 464px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block">
+<div style="flex: 2 1 520px; min-width: 0; max-width: 640px; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">Hi, I'm Mikalai. I run long distances and write code.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">By day I'm a frontend engineer in Poland. The rest of the time I run trails, preferably long ones with too much climbing.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">After a race I always wanted to show people where I'd been. What I had was a screenshot from a sports app, and it never felt like the day I remembered. So once I took a photo from a run, laid my GPS track over it and posted that on Instagram.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Making that one picture by hand took patience. I wanted to do it after every run, so I wrote a little web tool and called it Route Print. Then I wanted it on my phone, and the tool became an app. It has been through three names since: Show Your Run, How You Move and, finally, Show Your Move. Along the way it stopped being only about running.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">I still build it alone, and I keep one rule: a few taps, and the result has to be good enough to post as it is.</p>
+<p style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 36px">Mikalai</p>
+</div>
+</div>
+</section>
+
+<section style="padding: 112px 0; background: #3d4a3f; color: #fbfaf5">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 56px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">What I was looking at while making it</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 32px">
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 18px"><img src="img/portra.jpg" alt="" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; border-radius: 6px; display: block"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Film photos</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #d7ddd2">Soft colour, a bit of grain, a white border. A print you would keep in a drawer for years. Several looks started there.</p></div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 18px"><img src="img/sunset.jpg" alt="" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 35%; border-radius: 6px; display: block"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Sunsets</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #d7ddd2">The first palette I fell for was a tropical one: peach, coral, hot pink. It became the Sunset look.</p></div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 18px"><img src="img/alpine-3d.jpg" alt="" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 45%; border-radius: 6px; display: block"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">The shape of mountains</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #d7ddd2">On a climb you feel every contour line. I wanted people who weren&#39;t there to see them too.</p></div>
+</div>
+</div>
+</section>
+
+<section id="how" style="padding: 112px 0">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 56px 88px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">From watch to poster</h2>
+<ol style="margin: 0; padding: 0; list-style: none">
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Pick your activity</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #565a50">Trail or road. Each has its own looks and numbers: peaks and climbing for one, pace and cadence for the other.</p></li>
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Bring in the workout</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #565a50">Connect Strava, or open a GPX or FIT file from Garmin, Coros, Suunto or Polar.</p></li>
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Choose a look</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #565a50">Add your own photo if you like. Move, resize or hide anything with your fingers.</p></li>
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Share it</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #565a50">4:5 for the feed, 9:16 for stories. Or just keep it in your gallery.</p></li>
+</ol>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; gap: 20px; align-items: flex-start; justify-content: center">
+<img src="img/app-0-activity.jpg" alt="Choosing an activity in the app" style="width: 46%; max-width: 280px; border-radius: 20px; border: 1px solid #dfddd3; display: block; box-sizing: border-box">
+<img src="img/app-3-looks.jpg" alt="Choosing a look in the app editor" style="width: 46%; max-width: 280px; border-radius: 20px; margin-top: 56px; display: block">
+</div>
+</div>
+</section>
+
+<section style="padding: 0 0 112px">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">It began with running. Next, everything else you do</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 32px 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="img/trail.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Trail</strong><br>In the app now</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="img/road.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Road</strong><br>In the app now</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="img/hike.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Hike</strong><br>Coming next</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="img/ride.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Ride</strong><br>Coming next</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="img/gym.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Gym</strong><br>Coming next</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="img/racket.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Tennis, padel, table tennis</strong><br>Coming next</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="img/swim.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Swim</strong><br>Coming next</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="img/water.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Kayak, canoe, SUP, rowing</strong><br>Coming next</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="price" style="padding: 112px 0; background: #fbfaf5">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 48px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">Free to use. Pro if you want it all</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 360px; min-width: 0; box-sizing: border-box; padding: 40px; border-radius: 12px; background: #ebe9df; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Free</h3>
+<div style="font-family: 'Instrument Serif', Georgia, serif; font-size: 52px; line-height: 1">$0</div>
+<ul style="margin: 8px 0 0; padding: 0; list-style: none; font-size: 17px; line-height: 1.5"><li style="padding: 12px 0; border-top: 1px solid currentColor">Three looks in every activity</li><li style="padding: 12px 0; border-top: 1px solid currentColor">Strava, GPX and FIT import</li><li style="padding: 12px 0; border-top: 1px solid currentColor">Your own photos</li><li style="padding: 12px 0; border-top: 1px solid currentColor">Move, resize and hide elements</li></ul>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; box-sizing: border-box; padding: 40px; border-radius: 12px; background: #262925; color: #fbfaf5; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; color: #d2ff45">Pro</h3>
+<div style="font-family: 'Instrument Serif', Georgia, serif; font-size: 52px; line-height: 1">$45 a year</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.5">7 days free first. Or $5 a month.</p>
+<ul style="margin: 8px 0 0; padding: 0; list-style: none; font-size: 17px; line-height: 1.5"><li style="padding: 12px 0; border-top: 1px solid currentColor">Every look</li><li style="padding: 12px 0; border-top: 1px solid currentColor">Relief 3D</li><li style="padding: 12px 0; border-top: 1px solid currentColor">Peak names and heights</li><li style="padding: 12px 0; border-top: 1px solid currentColor">The Advanced editor</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 112px 0">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">Things people ask</h2>
+<div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 48px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; flex: 1 1 280px">Where do my runs and photos go?</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; flex: 2 1 420px; min-width: 0; color: #565a50">They stay on your phone. There is no account to create, no ads and no analytics.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 48px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; flex: 1 1 280px">Will the numbers match Strava?</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; flex: 2 1 420px; min-width: 0; color: #565a50">Yes. For a Strava activity the poster uses the distance, climbing and time that Strava shows you.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 48px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; flex: 1 1 280px">Does the poster carry your logo?</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; flex: 2 1 420px; min-width: 0; color: #565a50">No. Your poster is yours, free or Pro.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 48px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; flex: 1 1 280px">I have an idea, or something broke</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; flex: 2 1 420px; min-width: 0; color: #565a50">Write to me at <a href="mailto:nikappservices@gmail.com">nikappservices@gmail.com</a>. I read everything myself.</p></div>
+</div>
+</div>
+</section>
+
+<section id="get" style="padding: 112px 0; background: #d2ff45">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance; font-size: clamp(48px, 8vw, 104px)">Move it. Style it. Share it.</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; max-width: 34em">On iPhone, it's in the App Store. On Android it's still in closed testing: write to me and I'll add you.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px"><a href="mailto:nikappservices@gmail.com?subject=iPhone%20app" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; border-radius: 26px; background: #d2ff45; color: #20231f; font-size: 17px; font-weight: 700; text-decoration: none; background: #20231f; color: #fbfaf5">Get the iPhone link</a><a href="mailto:nikappservices@gmail.com?subject=Android%20test" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; border-radius: 26px; border: 1px solid currentColor; color: inherit; font-size: 17px; font-weight: 500; text-decoration: none">Join the Android test</a></div>
+</div>
+</section>
+</main>
+
+<footer style="background: #20231f; color: #d7ddd2">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; padding-top: 40px; padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; font-size: 16px">
+<div>Show Your Move, made by Mikalai Malyhin in Poland</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 28px"><a href="mailto:nikappservices@gmail.com" style="color: inherit">Email me</a><a href="https://paburitel.github.io/show-your-move/" style="color: inherit">Privacy policy</a></div>
+</div>
+</footer>
+</div>
+
+<script>
+const looks = [
+      { name: 'Olive Grove', bg: '#4a5341', src: 'img/olive.jpg', alt: 'Olive Grove poster of a mountain loop with an elevation profile' },
+      { name: 'Alpine 3D', bg: '#2b2321', src: 'img/alpine-3d.jpg', alt: 'Alpine poster of the same loop over 3D terrain at dusk' },
+      { name: 'Sunset', bg: '#8f2450', src: 'img/sunset.jpg', alt: 'Sunset poster of the same loop over a pink and orange sky' }
+    ];
+const hero = document.getElementById('hero'), img = document.getElementById('heroImg'), btns = document.querySelectorAll('[data-look]');
+looks.forEach((l) => { new Image().src = l.src; });
+btns.forEach((b, i) => b.addEventListener('click', () => {
+  hero.style.background = looks[i].bg; img.src = looks[i].src; img.alt = looks[i].alt;
+  btns.forEach((x, n) => {
+    x.setAttribute('aria-pressed', n === i);
+    x.style.background = n === i ? '#fbfaf5' : 'transparent';
+    x.style.color = n === i ? '#20231f' : '#fbfaf5';
+  });
+}));
+</script>
+</body>
+</html>
