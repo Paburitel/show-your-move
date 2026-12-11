@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Show Your Move: zamień trening w plakat</title>
+<meta name="description" content="Show Your Move zamienia trening w plakat: Twoja trasa, Twoje liczby i góra, na którą wbiegłeś.">
+<!-- temporary preview: keep out of search engines -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="../img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0}
+a{color:#4e5e50}a:hover{color:#20231f}
+a:focus-visible,button:focus-visible{outline:3px solid #d2ff45;outline-offset:3px}
+header a:hover,footer a:hover{opacity:.8}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}header{transition:none!important}}
+</style>
+</head>
+<body>
+<div style="font-family: 'DM Sans', system-ui, sans-serif; background: #f3f1e9; color: #20231f; overflow-x: clip">
+
+<header id="hero" style="background: #4a5341; color: #fbfaf5; transition: background .5s">
+<nav aria-label="Menu" style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; padding-top: 20px; padding-bottom: 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 28px">
+<a href="#top" id="top" style="display: flex; align-items: center; gap: 12px; min-height: 44px; color: inherit; text-decoration: none; font-size: 18px; font-weight: 700"><img src="../img/icon.png" alt="" style="width: 40px; height: 40px; border-radius: 10px">Show Your Move</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0 28px; font-size: 16px">
+<a href="#examples" style="color: inherit; text-decoration: none; line-height: 44px">Przykłady</a>
+<a href="#story" style="color: inherit; text-decoration: none; line-height: 44px">Moja historia</a>
+<a href="#how" style="color: inherit; text-decoration: none; line-height: 44px">Jak to działa</a>
+<a href="#price" style="color: inherit; text-decoration: none; line-height: 44px">Cena</a>
+<a href="../" lang="en" hreflang="en" style="color: inherit; line-height: 44px">English</a>
+</div>
+</nav>
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; padding-top: 40px; padding-bottom: 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 72px">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<h1 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(48px, 7vw, 88px); line-height: 1; letter-spacing: -0.02em; text-wrap: balance">Twój bieg zasługuje na coś lepszego niż zrzut ekranu.</h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; max-width: 30em">Show Your Move zamienia trening w plakat: Twoja trasa, Twoje liczby i góra, na którą wbiegłeś. Wybierz styl, udostępnij i gotowe.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px"><a href="#get" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; border-radius: 26px; background: #d2ff45; color: #20231f; font-size: 17px; font-weight: 700; text-decoration: none">Pobierz aplikację</a><a href="#story" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; border-radius: 26px; border: 1px solid currentColor; color: inherit; font-size: 17px; font-weight: 500; text-decoration: none">Dlaczego ją zrobiłem</a></div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px; align-items: center">
+<img id="heroImg" src="../img/olive-h.jpg" alt="Olive Grove poster of a mountain loop with an elevation profile" style="width: 100%; max-width: 460px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block; box-shadow: 0 24px 60px rgba(0,0,0,.35)">
+<div role="group" aria-label="Zmień styl tego biegu" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px">
+<button type="button" data-look="0" aria-pressed="true" style="min-height: 44px; padding: 0 20px; border-radius: 22px; border: 1px solid #fbfaf5; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; background: #fbfaf5; color: #20231f">Olive Grove</button><button type="button" data-look="1" aria-pressed="false" style="min-height: 44px; padding: 0 20px; border-radius: 22px; border: 1px solid #fbfaf5; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; background: transparent; color: #fbfaf5">Alpine</button><button type="button" data-look="2" aria-pressed="false" style="min-height: 44px; padding: 0 20px; border-radius: 22px; border: 1px solid #fbfaf5; font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; background: transparent; color: #fbfaf5">Run club</button>
+</div>
+<p style="margin: 0; font-size: 16px">Ten sam bieg, trzy style. Sprawdź je.</p>
+</div>
+</div>
+</header>
+
+<main>
+<section id="examples" style="padding: 112px 0">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; align-items: end; gap: 20px 72px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance; flex: 1 1 420px">Niedzielna dycha: zwykle i na trzy inne sposoby</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; flex: 1 1 380px; min-width: 0; color: #565a50">Liczby już masz. Aplikacja zapisała je na białym ekranie, obok małej mapki. Zobacz, jak może wyglądać te same dziesięć kilometrów.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<figure style="margin: 0; flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="width: 100%; aspect-ratio: 4 / 5; box-sizing: border-box; background: #ffffff; border: 1px solid #dfddd3; border-radius: 6px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; font-family: system-ui, sans-serif">
+<div style="font-size: 18px; font-weight: 600">Niedzielny bieg</div>
+<div style="background: #eceeec; border-radius: 4px; height: 38%; display: flex; align-items: center; justify-content: center"><svg viewBox="0 0 270 240" aria-hidden="true" style="width: 55%; height: 80%"><path d="M20 210V60H110V105H165V15H250V165H205V232H105V210Z" fill="none" stroke="#6d726c" stroke-width="5" stroke-linejoin="round"/></svg></div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; font-size: 15px"><div>Dystans<br><strong>10,13 km</strong></div><div>Czas<br><strong>52:19</strong></div><div>Tempo<br><strong>5:10 /km</strong></div><div>Kadencja<br><strong>176 kr./min</strong></div></div>
+</div>
+<figcaption style="font-size: 16px; line-height: 1.5"><strong>Zrzut ekranu</strong><br>Dokładny. Nikt się przy nim nie zatrzyma.</figcaption>
+</figure>
+<figure style="margin: 0; flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<img src="../img/club.jpg" alt="Plakat Run club: zielona trasa na czarnym tle nad limonkowym panelem z napisem Sunday 10K" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block">
+<figcaption style="font-size: 16px; line-height: 1.5"><strong>Run club</strong><br>Głośny, na dzień, kiedy czujesz się szybki.</figcaption>
+</figure>
+<figure style="margin: 0; flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<img src="../img/grid.jpg" alt="Plakat Night grid: świecąca trasa na ciemnej siatce ulic" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block">
+<figcaption style="font-size: 16px; line-height: 1.5"><strong>Night grid</strong><br>Ulice po zmroku.</figcaption>
+</figure>
+<figure style="margin: 0; flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<img src="../img/minimal.jpg" alt="Plakat Minimal: cienka brzoskwiniowa trasa i cztery liczby na czarnym tle" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block">
+<figcaption style="font-size: 16px; line-height: 1.5"><strong>Minimal</strong><br>Trasa i cztery liczby.</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section style="background: #262925; color: #fbfaf5">
+<div style="display: flex; flex-wrap: wrap; align-items: stretch">
+<img src="../img/relief3.jpg" alt="Plakat Relief 3D z UltraKotliny: biała trasa nad zalesionymi górami, profil wysokości i pięć nazwanych szczytów" style="flex: 1 1 480px; min-width: 0; width: 100%; max-height: 860px; object-fit: cover; display: block">
+<div style="flex: 1 1 480px; min-width: 0; box-sizing: border-box; padding: 88px max(24px, 5vw); display: flex; flex-direction: column; justify-content: center; gap: 28px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">Ten jest mój. Zajął piętnaście godzin.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 34em">UltraKotlina 100, z Kowar do Szklarskiej Poręby, październik 2026. Na mecie zostaje tylko cienka linia na płaskiej mapie, która nic nie mówi o tym, jaki to był dzień.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 34em">Relief 3D przenosi tę linię z powrotem w góry. Aplikacja buduje prawdziwy teren wokół Twojej trasy. Obracasz go palcem, wybierasz świt, dzień, zachód słońca albo noc i zaznaczasz szczyty, przez które biegłeś.</p>
+<dl style="margin: 0; display: flex; flex-wrap: wrap; gap: 20px 48px">
+<div><dt style="font-size: 16px; color: #d7ddd2">Dystans</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 44px; white-space: nowrap">109,3 km</dd></div>
+<div><dt style="font-size: 16px; color: #d7ddd2">Przewyższenie</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 44px; white-space: nowrap">3476 m</dd></div>
+<div><dt style="font-size: 16px; color: #d7ddd2">Czas</dt><dd style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-size: 44px; white-space: nowrap">15:07:11</dd></div>
+</dl>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #b9bdb4">Dane mapy © współtwórcy OpenStreetMap. Teren: Mapterhorn, Copernicus, Terrain Tiles, ESA WorldCover © ESA 2021.</p>
+</div>
+</div>
+</section>
+
+<section id="story" style="padding: 112px 0">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-wrap: wrap; gap: 56px 88px; align-items: stretch">
+<figure style="margin: 0; flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<div style="position: relative; flex: 1 1 auto; width: 100%; aspect-ratio: 1 / 1; border-radius: 6px; overflow: hidden"><img src="../img/mikalai.jpg" alt="Mikalai z kijami na górskiej łące podczas UltraKotliny" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% center; display: block"></div>
+<figcaption style="font-size: 14px; line-height: 1.5; color: #565a50">UltraKotlina, 2026. Zdjęcie © Dominik Sadowski, <a href="https://dominiksadowski.pl">dominiksadowski.pl</a></figcaption>
+</figure>
+<div style="flex: 2 1 520px; min-width: 0; max-width: 640px; display: flex; flex-direction: column; gap: 24px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">Cześć, jestem Mikalai. Biegam długie dystanse i piszę kod.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Jestem Białorusinem i mieszkam w Polsce. Na co dzień pracuję jako frontend developer. Resztę czasu spędzam na szlakach, najchętniej długich i z dużym przewyższeniem.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Po każdym biegu chciałem pokazać, gdzie byłem. Miałem tylko zrzut ekranu z aplikacji sportowej, który nigdy nie oddawał tego dnia. Więc kiedyś wziąłem zdjęcie z biegu, nałożyłem na nie swój ślad GPS i wrzuciłem to na Instagram.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Zrobienie jednego takiego obrazka ręcznie wymagało cierpliwości. Chciałem robić to po każdym biegu, więc napisałem małe narzędzie w przeglądarce i nazwałem je Route Print. Potem chciałem mieć je w telefonie i narzędzie stało się aplikacją. Od tego czasu miała trzy nazwy: Show Your Run, How You Move i w końcu Show Your Move. Po drodze przestała być tylko o bieganiu.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6">Nadal tworzę ją sam i trzymam się jednej zasady: kilka dotknięć, a efekt ma być na tyle dobry, żeby od razu go opublikować.</p>
+</div>
+</div>
+<img src="../img/signature.png" alt="Mikalai Malyhin" style="width: 320px; max-width: 100%; height: auto; display: block; align-self: flex-end">
+</div>
+</section>
+
+<section style="padding: 112px 0; background: #3d4a3f; color: #fbfaf5">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 56px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">Co mnie inspirowało</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 48px 32px">
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 18px"><img src="../img/portra.jpg" alt="" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; border-radius: 6px; display: block"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Zdjęcia z kliszy</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #d7ddd2">Miękkie kolory, trochę ziarna, biała ramka. Odbitka, którą trzyma się latami w szufladzie. Od tego zaczęło się kilka stylów.</p></div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 18px"><img src="../img/sunset.jpg" alt="" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 35%; border-radius: 6px; display: block"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Zachody słońca</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #d7ddd2">Pierwsza paleta, w której się zakochałem, była tropikalna: brzoskwinia, koral, mocny róż. Tak powstał styl Sunset.</p></div>
+<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 18px"><img src="../img/mountains.jpg" alt="" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 45%; border-radius: 6px; display: block"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Kształt gór</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #d7ddd2">Na podbiegu czujesz każdą poziomicę. Chciałem, żeby zobaczyli je też ci, których tam nie było.</p></div>
+</div>
+</div>
+</section>
+
+<section id="how" style="padding: 112px 0">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; gap: 56px 88px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">Od zegarka do plakatu</h2>
+<ol style="margin: 0; padding: 0; list-style: none">
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Wybierz aktywność</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #565a50">Do wyboru osiem, każda z własnymi stylami i liczbami: szczyty dla trailu, prędkość dla roweru, tętno dla siłowni.</p></li>
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Dodaj trening</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #565a50">Połącz Stravę albo otwórz plik GPX lub FIT z Garmina, Corosa, Suunto czy Polara.</p></li>
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Wybierz styl</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #565a50">Jeśli chcesz, dodaj własne zdjęcie. Każdy element przesuniesz, powiększysz albo ukryjesz palcami.</p></li>
+<li style="display: flex; flex-direction: column; gap: 6px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Udostępnij</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; color: #565a50">4:5 do posta, 9:16 do relacji. Albo po prostu zostaw w galerii.</p></li>
+</ol>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; gap: 20px; align-items: flex-start; justify-content: center">
+<img src="../img/app-sports.jpg" alt="Wybór aktywności w aplikacji: gry rakietowe, siłownia, pływanie" style="width: 46%; max-width: 280px; border-radius: 20px; border: 1px solid #dfddd3; display: block; box-sizing: border-box">
+<img src="../img/app-looks.jpg" alt="Wybór stylu dla treningu na siłowni w edytorze aplikacji" style="width: 46%; max-width: 280px; border-radius: 20px; margin-top: 56px; display: block">
+</div>
+</div>
+</section>
+
+<section style="padding: 0 0 112px">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">Zaczęło się od biegania. Teraz to wszystko, co robisz</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 32px 24px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="../img/trail.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Trail</strong><br>Szczyty, przewyższenie, Relief 3D</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="../img/road.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Bieg uliczny</strong><br>Tempo i kadencja</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="../img/hike.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Wędrówka</strong><br>Podejścia, zejścia, czas na trasie</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="../img/ride.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Rower</strong><br>Prędkość i moc</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="../img/gym.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Siłownia</strong><br>Tętno narysowane jak EKG</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="../img/racket.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Tenis, padel, tenis stołowy</strong><br>Tętno, kalorie, wynik</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="../img/swim.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Pływanie</strong><br>Metry i tempo na 100 m</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<img src="../img/water.jpg" alt="" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; display: block">
+<div style="font-size: 16px; line-height: 1.5"><strong>Kajak, kanu, SUP, wioślarstwo</strong><br>Trasa i prędkość na wodzie</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="price" style="padding: 112px 0; background: #fbfaf5">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 48px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">Za darmo. Pro, jeśli chcesz wszystko</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px">
+<div style="flex: 1 1 360px; min-width: 0; box-sizing: border-box; padding: 40px; border-radius: 12px; background: #ebe9df; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700">Za darmo</h3>
+<div style="font-family: 'Instrument Serif', Georgia, serif; font-size: 52px; line-height: 1">0 $</div>
+<ul style="margin: 8px 0 0; padding: 0; list-style: none; font-size: 17px; line-height: 1.5"><li style="padding: 12px 0; border-top: 1px solid currentColor">Trzy style w każdej aktywności</li><li style="padding: 12px 0; border-top: 1px solid currentColor">Import ze Stravy, GPX i FIT</li><li style="padding: 12px 0; border-top: 1px solid currentColor">Własne zdjęcia</li><li style="padding: 12px 0; border-top: 1px solid currentColor">Przesuwanie, skalowanie i ukrywanie elementów</li></ul>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; box-sizing: border-box; padding: 40px; border-radius: 12px; background: #262925; color: #fbfaf5; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; color: #d2ff45">Pro</h3>
+<div style="font-family: 'Instrument Serif', Georgia, serif; font-size: 52px; line-height: 1">45 $ rocznie</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.5">Najpierw 7 dni za darmo. Albo 5 $ miesięcznie.</p>
+<ul style="margin: 8px 0 0; padding: 0; list-style: none; font-size: 17px; line-height: 1.5"><li style="padding: 12px 0; border-top: 1px solid currentColor">Wszystkie style</li><li style="padding: 12px 0; border-top: 1px solid currentColor">Relief 3D</li><li style="padding: 12px 0; border-top: 1px solid currentColor">Nazwy i wysokości szczytów</li><li style="padding: 12px 0; border-top: 1px solid currentColor">Edytor zaawansowany</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 112px 0">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance">Częste pytania</h2>
+<div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 48px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; flex: 1 1 280px">Gdzie trafiają moje biegi i zdjęcia?</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; flex: 2 1 420px; min-width: 0; color: #565a50">Zostają w Twoim telefonie. Nie trzeba zakładać konta, nie ma reklam ani analityki.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 48px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; flex: 1 1 280px">Czy liczby będą zgodne ze Stravą?</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; flex: 2 1 420px; min-width: 0; color: #565a50">Tak. Dla aktywności ze Stravy plakat pokazuje dystans, przewyższenie i czas takie, jak w Stravie.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 48px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; flex: 1 1 280px">Czy na plakacie jest Twoje logo?</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; flex: 2 1 420px; min-width: 0; color: #565a50">Nie. Twój plakat należy do Ciebie, w wersji darmowej i Pro.</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 48px; padding: 24px 0; border-top: 1px solid #dfddd3"><h3 style="margin: 0; font-size: 20px; line-height: 1.3; font-weight: 700; flex: 1 1 280px">Mam pomysł albo coś nie działa</h3><p style="margin: 0; font-size: 18px; line-height: 1.6; flex: 2 1 420px; min-width: 0; color: #565a50">Napisz do mnie na <a href="mailto:nikappservices@gmail.com">nikappservices@gmail.com</a>. Wszystko czytam sam.</p></div>
+</div>
+</div>
+</section>
+
+<section id="get" style="padding: 112px 0; background: #d2ff45">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
+<h2 style="margin: 0; font-family: 'Instrument Serif', Georgia, serif; font-weight: 400; font-size: clamp(38px, 5vw, 60px); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance; font-size: clamp(48px, 8vw, 104px)">Move it. Style it. Udostępnij.</h2>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; max-width: 34em">Na iPhone’a jest w App Store. Na Androidzie trwają jeszcze zamknięte testy: napisz do mnie, a dodam Cię.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px"><a href="mailto:nikappservices@gmail.com?subject=iPhone%20app" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; border-radius: 26px; background: #d2ff45; color: #20231f; font-size: 17px; font-weight: 700; text-decoration: none; background: #20231f; color: #fbfaf5">Poproś o link na iPhone’a</a><a href="mailto:nikappservices@gmail.com?subject=Testy%20Android" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; box-sizing: border-box; border-radius: 26px; border: 1px solid currentColor; color: inherit; font-size: 17px; font-weight: 500; text-decoration: none">Dołącz do testów na Androidzie</a></div>
+</div>
+</section>
+</main>
+
+<footer style="background: #20231f; color: #d7ddd2">
+<div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; padding-top: 40px; padding-bottom: 40px; display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; font-size: 16px">
+<div>Show Your Move, stworzone przez Mikalaia Malyhina w Polsce</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 28px"><a href="mailto:nikappservices@gmail.com" style="color: inherit">Napisz do mnie</a><a href="https://paburitel.github.io/show-your-move/" style="color: inherit">Polityka prywatności</a></div>
+</div>
+</footer>
+</div>
+
+<script>
+const looks = [
+      { name: 'Olive Grove', bg: '#4a5341', src: '../img/olive-h.jpg', alt: 'Plakat Olive Grove górskiej pętli z profilem wysokości' },
+      { name: 'Alpine', bg: '#26302b', src: '../img/alpine-h.jpg', alt: 'Plakat Alpine tej samej pętli: duży tytuł, trasa i profil wysokości' },
+      { name: 'Run club', bg: '#1c1d1b', src: '../img/club-h.jpg', alt: 'Plakat Run club tej samej pętli: limonkowy panel z tytułem i czterema liczbami' }
+    ];
+const hero = document.getElementById('hero'), img = document.getElementById('heroImg'), btns = document.querySelectorAll('[data-look]');
+looks.forEach((l) => { new Image().src = l.src; });
+btns.forEach((b, i) => b.addEventListener('click', () => {
+  hero.style.background = looks[i].bg; img.src = looks[i].src; img.alt = looks[i].alt;
+  btns.forEach((x, n) => {
+    x.setAttribute('aria-pressed', n === i);
+    x.style.background = n === i ? '#fbfaf5' : 'transparent';
+    x.style.color = n === i ? '#20231f' : '#fbfaf5';
+  });
+}));
+</script>
+</body>
+</html>
