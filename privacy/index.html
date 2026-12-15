@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Show Your Move</title>
+<style>
+  :root { --bg: #f3f1e9; --ink: #20231f; --sub: #767970; --accent: #4e5e50; --line: #dfddd3; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1d201c; --ink: #ecebe4; --sub: #a3a69d; --accent: #b9cdb2; --line: #3a3e38; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  a { color: var(--accent); }
+  em { color: var(--sub); font-style: normal; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy — Show Your Move</h1>
+<p><em>Last updated: 10 December 2026</em></p>
+<p>Show Your Move ("the app") turns a recorded workout into a poster. This policy explains what the app does with your data.</p>
+<p><strong>Developer:</strong> Mikalai Malyhin<br />
+<strong>Contact:</strong> nikappservices@gmail.com</p>
+<h2>Summary</h2>
+<ul>
+<li>The app has no accounts, no analytics and no advertising.</li>
+<li>Your activity files, photos and posters stay on your device.</li>
+<li>The app contacts the internet only for optional features, described below, and for subscriptions if you buy one.</li>
+<li>If you choose to connect Strava, the app reads your activities from your own Strava account, only to the extent you allow.</li>
+</ul>
+<h2>Data stored on your device</h2>
+<ul>
+<li><strong>Activity files</strong> (.fit / .gpx) that you import: the route, elevation, time, heart rate and cadence they contain.</li>
+<li><strong>Photos</strong> that you choose as a poster background. The app copies the chosen photo into its own storage.</li>
+<li><strong>Posters and their settings</strong>, thumbnails, and your app settings.</li>
+</ul>
+<p>This data is kept in the app's private storage. It is not sent to the developer or to anyone else. Deleting a run in
+the app deletes its files; uninstalling the app deletes everything.</p>
+<h2>Data sent over the internet</h2>
+<p>The app sends data only when you use these features:</p>
+<ol>
+<li><strong>3D relief background.</strong> To draw the terrain around your route, the app downloads elevation, land-cover,
+   building and place-name map tiles for that area. They come from map data hosted by the developer on Cloudflare R2
+   (terrain from Mapterhorn, land cover and buildings from OpenStreetMap vector tiles by Protomaps) and from public
+   datasets on Amazon Web Services (ESA WorldCover). The request contains the map tile coordinates of the area and,
+   like any internet request, your IP address. It does not contain the track itself, your name or any identifier.
+   Peak names are looked up in the same map data on your device; no coordinates of your route are sent for them.</li>
+<li>
+<p><strong>App configuration.</strong> When the app starts, it downloads a small public settings file from the developer's
+   Supabase project (which looks are free or Pro, and the addresses of the map data). The request contains only
+   your IP address; it does not contain any identifier or any of your data.</p>
+</li>
+<li>
+<p><strong>Strava import (optional).</strong> If you tap "Connect with Strava", you sign in on Strava's own page and allow the app
+   to read your activities (permission <code>read</code> and <code>activity:read_all</code>, which includes your private activities).
+   The app then downloads the list of your recent activities and, for the one you pick, its route, elevation, time,
+   heart rate and cadence, and turns it into a poster exactly as if you had imported a file. Strava data is used only
+   to make your poster, is shown only to you, and is not shared with anyone else by the app. Your Strava sign-in tokens
+   are stored in your device's secure storage. Because the exchange of the Strava authorization code requires a secret
+   key, it goes through a small relay function hosted on Supabase; it passes the code and tokens to and from Strava and
+   does not store or log them. You can disconnect at any time with "Disconnect" in the app, which also revokes the
+   app's access at Strava, or in your Strava settings under My Apps. Uninstalling the app deletes the tokens and every
+   imported activity. See the <a href="https://www.strava.com/legal/privacy">Strava privacy policy</a> and
+   <a href="https://supabase.com/privacy">Supabase</a>.</p>
+</li>
+</ol>
+<p>These services are operated by third parties and may log requests under their own policies:
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, <a href="https://aws.amazon.com/privacy/">Amazon Web Services</a>,
+<a href="https://supabase.com/privacy">Supabase</a>, and, if you use the Strava import, Strava.</p>
+<h2>Permissions</h2>
+<ul>
+<li><strong>Internet:</strong> for the features above and for purchases.</li>
+<li><strong>Storage (Android 12 and older only):</strong> to save the finished poster to your gallery.</li>
+<li><strong>Photos, add only (iPhone):</strong> to save the finished poster to your photo library. The app can add a poster; it cannot read your library.</li>
+</ul>
+<p>The app does not ask to read your photo library. A background photo is chosen in the system photo picker,
+which hands the app only the photo you pick; on Android 13 and newer a poster is saved without any permission.</p>
+<h2>Purchases</h2>
+<p>Subscriptions are sold through Google Play on Android and through the App Store on iPhone; the store processes the
+payment and the app never receives your payment details. To check whether a subscription is active, the app uses
+RevenueCat. RevenueCat receives an anonymous app user ID generated on your device and the purchase information from
+the store (product, purchase and expiry dates, country and currency of the store). It does not receive your name, email address, runs or photos. See the
+<a href="https://www.revenuecat.com/privacy">RevenueCat privacy policy</a>.</p>
+<h2>Sharing</h2>
+<p>When you tap Share or Save, the poster image is passed to the app or gallery you choose. What happens next is
+governed by that app. If the poster was made from a Strava activity, sharing it is your own decision; the app never
+posts or writes anything to Strava.</p>
+<h2>Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect personal data from them.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at this address with a new date.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: nikappservices@gmail.com</p>
+</main>
+</body>
+</html>

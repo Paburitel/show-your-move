@@ -1,6 +1,7 @@
-# Show Your Move — privacy policy
+# showyourmove.app
 
-Public page of the privacy policy of the Show Your Move app: https://paburitel.github.io/show-your-move/
+Website of the Show Your Move app, served by GitHub Pages at https://showyourmove.app
 
-The source is `docs/privacy-policy.md` in the app repository; `index.html` and `privacy-policy.html` here are built
-from it with `python3 tools/store/policy_html.py`.
+- `index.html`, `pl/index.html`: landing page (English, Polish), built from the Claude design canvas.
+- `privacy/index.html` and `privacy-policy.html`: privacy policy. The source is `docs/privacy-policy.md` in the app repository; build with `python3 tools/store/policy_html.py`.
+- `landing/`: redirects from the old preview address.
