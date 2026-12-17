@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["TEAMID.com.paburitel.howyoumove"],
+        "appID": "TEAMID.com.paburitel.howyoumove",
+        "components": [{ "/": "/p/*", "comment": "template pack links from QR codes" }],
+        "paths": ["/p/*"]
+      }
+    ]
+  }
+}

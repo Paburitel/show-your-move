@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Template pack · Show Your Move</title>
+<meta name="description" content="Add this template pack to Show Your Move and make your workout poster in its looks.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/img/icon.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+body{margin:0;font-family:'DM Sans',system-ui,sans-serif;background:#f3f1e9;color:#20231f}
+a{color:#4e5e50}
+a:focus-visible,button:focus-visible{outline:3px solid #d2ff45;outline-offset:3px}
+.wrap{box-sizing:border-box;max-width:560px;margin:0 auto;padding:20px 24px 56px}
+.brand{display:flex;align-items:center;gap:12px;min-height:44px;color:inherit;text-decoration:none;font-size:18px;font-weight:700}
+.brand img{width:40px;height:40px;border-radius:10px}
+.card{margin-top:28px;background:#fbfaf5;border:1px solid #dfddd3;border-radius:20px;padding:32px 24px;text-align:center}
+.logo{width:104px;height:104px;border-radius:26px;object-fit:contain;display:block;margin:0 auto}
+.eyebrow{margin:18px 0 0;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#6b6f65}
+h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(36px,9vw,52px);line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+.line{margin:10px 0 0;font-size:17px;color:#565a50}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.chip{padding:6px 14px;border-radius:999px;border:1px solid #dfddd3;background:#f3f1e9;font-size:14px;font-weight:500}
+.code{margin-top:26px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+.code strong{font-size:30px;letter-spacing:.14em;font-weight:700}
+.copy{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid #20231f;background:transparent;font:inherit;font-size:15px;font-weight:500;cursor:pointer;color:#20231f}
+.btns{display:flex;flex-direction:column;gap:12px;margin-top:28px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:27px;font-size:17px;font-weight:700;text-decoration:none;box-sizing:border-box;padding:0 24px}
+.btn.main{background:#20231f;color:#fbfaf5}
+.btn.alt{border:1px solid #20231f;color:#20231f;background:transparent;font-weight:500}
+.steps{margin:32px 0 0;padding:0 0 0 20px;font-size:16px;line-height:1.6;color:#383b34}
+.note{margin-top:18px;font-size:14px;line-height:1.5;color:#6b6f65}
+.err{margin-top:28px;font-size:17px;line-height:1.55}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="brand" href="/"><img src="/img/icon.png" alt="">Show Your Move</a>
+
+<main id="pack" hidden>
+<div class="card">
+<img id="logo" class="logo" alt="" hidden>
+<p class="eyebrow">Template pack</p>
+<h1 id="name"></h1>
+<p id="line" class="line" hidden></p>
+<div id="chips" class="chips"></div>
+<div class="code"><strong id="code"></strong><button id="copy" class="copy" type="button">Copy code</button></div>
+<div class="btns">
+<a id="open" class="btn main" href="#">Open in Show Your Move</a>
+<a id="ios" class="btn alt" href="#">Download on the App Store</a>
+<a id="android" class="btn alt" href="#">Get it on Google Play</a>
+</div>
+</div>
+<ol class="steps">
+<li>Install Show Your Move, free.</li>
+<li>Scan the QR code again, or open <strong>Account → Template packs</strong> and enter the code.</li>
+<li>Import your workout and pick one of the pack's looks.</li>
+</ol>
+<p class="note">The pack's looks are free. On Android the pack is added by itself when you install the app from the button above.</p>
+</main>
+
+<main id="bad" hidden>
+<h1 style="margin-top:28px">This code doesn't open a pack</h1>
+<p id="badText" class="err">Check the code on your card. If it still doesn't work, the pack may have ended.</p>
+<p class="err"><a href="/">About Show Your Move</a></p>
+</main>
+</div>
+<script>
+(function () {
+  // where the store buttons go; Android passes the code on so the app adds the pack after it is installed
+  var APP_STORE = 'https://apps.apple.com/app/show-your-move/id0000000000';
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.paburitel.howyoumove';
+  var API = 'https://edaduglhdshglsbenpap.supabase.co/functions/v1/packs';
+
+  var q = new URLSearchParams(location.search);
+  var raw = q.get('c') || (location.pathname.match(/^\/p\/([^/]+)/) || [])[1] || '';
+  var code = decodeURIComponent(raw).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 32);
+  var $ = function (id) { return document.getElementById(id); };
+  function bad(text) { $('pack').hidden = true; $('bad').hidden = false; if (text) $('badText').textContent = text; document.title = 'Pack not found · Show Your Move'; }
+  if (code.length < 4) { bad(); return; }
+
+  $('code').textContent = code;
+  $('open').href = 'showyourmove://pack/' + code;
+  $('ios').href = APP_STORE;
+  $('android').href = PLAY + '&referrer=' + encodeURIComponent('pack=' + code);
+  // the phone's own store first
+  var ua = navigator.userAgent || '';
+  if (/iPhone|iPad|iPod/.test(ua)) $('android').hidden = true;
+  else if (/Android/.test(ua)) $('ios').hidden = true;
+  $('copy').addEventListener('click', function () {
+    var done = function () { $('copy').textContent = 'Copied'; setTimeout(function () { $('copy').textContent = 'Copy code'; }, 1600); };
+    if (navigator.clipboard) navigator.clipboard.writeText(code).then(done, function () {}); else done();
+  });
+
+  var SPORT = { trail: 'Trail', road: 'Road run', ride: 'Ride', hike: 'Hike', water: 'Paddle', racket: 'Racket', swim: 'Swim', gym: 'Gym' };
+  fetch(API + '?code=' + encodeURIComponent(code)).then(function (r) {
+    return r.json().then(function (j) { return { ok: r.ok, status: r.status, j: j }; });
+  }).then(function (res) {
+    if (!res.ok || !res.j.pack) {
+      bad(res.status === 410 ? 'This code has expired. Packs that were already added stay in the app.' : null);
+      return;
+    }
+    var p = res.j.pack;
+    $('name').textContent = p.name;
+    document.title = p.name + ' · Show Your Move';
+    var ev = p.event || {};
+    var line = [ev.tagline, ev.date].filter(Boolean).join(' · ') || (p.partner && p.partner.name) || '';
+    if (line) { $('line').textContent = line; $('line').hidden = false; }
+    if (p.logo) { $('logo').src = p.logo; $('logo').hidden = false; }
+    (p.activities || []).forEach(function (a) { var s = document.createElement('span'); s.className = 'chip'; s.textContent = SPORT[a] || a; $('chips').appendChild(s); });
+    $('pack').hidden = false;
+  }).catch(function () {
+    // offline or the server is down: the code and the buttons still work
+    $('name').textContent = 'Your pack';
+    $('pack').hidden = false;
+  });
+})();
+</script>
+</body>
+</html>
