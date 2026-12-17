@@ -4,7 +4,11 @@
     "target": {
       "namespace": "android_app",
       "package_name": "com.paburitel.howyoumove",
-      "sha256_cert_fingerprints": ["PLAY_APP_SIGNING_SHA256", "UPLOAD_KEY_SHA256"]
+      "sha256_cert_fingerprints": [
+        "3D:E3:3C:93:25:5F:55:52:FC:A1:A2:D0:0E:93:22:A2:C8:3E:69:D1:4A:0C:04:54:5F:73:B8:CF:DC:8C:C6:53",
+        "BB:81:12:E8:00:C8:41:5B:31:AB:7A:D6:C7:57:54:44:0F:2A:87:C4:6D:2B:10:F8:44:11:04:77:F1:FF:1F:72",
+        "21:98:9C:2B:7C:C7:AA:2B:E2:F6:15:E4:9B:32:E3:6B:14:89:38:94:9A:BA:1F:70:00:8B:6D:35:F7:2F:06:F3"
+      ]
     }
   }
 ]
