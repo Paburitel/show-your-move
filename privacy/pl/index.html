@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polityka prywatności — Show Your Move</title>
+<style>
+  :root { --bg: #f3f1e9; --ink: #20231f; --sub: #767970; --accent: #4e5e50; --line: #dfddd3; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1d201c; --ink: #ecebe4; --sub: #a3a69d; --accent: #b9cdb2; --line: #3a3e38; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 21px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  a { color: var(--accent); }
+  em { color: var(--sub); font-style: normal; }
+  li { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>Polityka prywatności — Show Your Move</h1>
+<p><em>Ostatnia aktualizacja: 18 grudnia 2026</em></p>
+<p>Show Your Move („aplikacja”) zamienia zapisany trening w plakat. Ta polityka wyjaśnia, co aplikacja robi z Twoimi danymi.
+W razie rozbieżności rozstrzyga <a href="https://showyourmove.app/privacy/">wersja angielska</a>.</p>
+<p><strong>Twórca:</strong> Mikalai Malyhin<br />
+<strong>Kontakt:</strong> nikappservices@gmail.com</p>
+<h2>W skrócie</h2>
+<ul>
+<li>Aplikacja nie ma kont, analityki ani reklam.</li>
+<li>Twoje pliki aktywności, zdjęcia i plakaty zostają na Twoim urządzeniu.</li>
+<li>Aplikacja łączy się z internetem tylko dla opcjonalnych funkcji opisanych poniżej oraz w sprawie subskrypcji, jeśli ją kupisz.</li>
+<li>Jeśli zdecydujesz się połączyć Stravę, aplikacja odczytuje aktywności z Twojego konta Strava tylko w zakresie, na który pozwolisz.</li>
+</ul>
+<h2>Dane przechowywane na urządzeniu</h2>
+<ul>
+<li><strong>Pliki aktywności</strong> (.fit / .gpx), które importujesz: trasa, wysokość, czas, tętno i kadencja, które zawierają.</li>
+<li><strong>Zdjęcia</strong>, które wybierasz jako tło plakatu. Aplikacja kopiuje wybrane zdjęcie do własnej pamięci.</li>
+<li><strong>Plakaty i ich ustawienia</strong>, miniatury oraz ustawienia aplikacji.</li>
+</ul>
+<p>Te dane są przechowywane w prywatnej pamięci aplikacji. Nie są wysyłane do twórcy ani nikomu innemu. Usunięcie
+aktywności w aplikacji usuwa jej pliki; odinstalowanie aplikacji usuwa wszystko.</p>
+<h2>Dane wysyłane przez internet</h2>
+<p>Aplikacja wysyła dane tylko wtedy, gdy korzystasz z tych funkcji:</p>
+<ol>
+<li><strong>Tło z reliefem 3D.</strong> Aby narysować teren wokół trasy, aplikacja pobiera kafelki map z wysokościami, pokryciem
+   terenu, budynkami i nazwami miejsc dla tego obszaru. Pochodzą one z danych map hostowanych przez twórcę w Cloudflare
+   R2 (teren z Mapterhorn, pokrycie terenu i budynki z kafelków wektorowych OpenStreetMap od Protomaps) oraz z publicznych
+   zbiorów danych w Amazon Web Services (ESA WorldCover). Zapytanie zawiera współrzędne kafelków obszaru i, jak każde
+   zapytanie w internecie, Twój adres IP. Nie zawiera samej trasy, Twojego imienia ani żadnego identyfikatora.
+   Nazwy szczytów są wyszukiwane w tych samych danych na Twoim urządzeniu; współrzędne trasy nie są w tym celu wysyłane.</li>
+<li><strong>Konfiguracja aplikacji.</strong> Przy starcie aplikacja pobiera mały publiczny plik ustawień z projektu Supabase twórcy
+   (które wyglądy są darmowe, a które Pro, adresy danych map oraz poprawki tekstów aplikacji w języku Twojego
+   telefonu) i sprawdza, czy dodane przez Ciebie pakiety szablonów
+   mają nowe wersje. Te zapytania zawierają tylko Twój adres IP, kod języka i publiczne identyfikatory pakietów; nie zawierają
+   żadnego Twojego identyfikatora ani Twoich danych.</li>
+<li><strong>Import ze Stravy (opcjonalny).</strong> Jeśli dotkniesz „Connect with Strava”, logujesz się na stronie Stravy i pozwalasz
+   aplikacji odczytywać Twoje aktywności (uprawnienia <code>read</code> i <code>activity:read_all</code>, które obejmują aktywności prywatne).
+   Aplikacja pobiera wtedy listę ostatnich aktywności, a dla wybranej — jej trasę, wysokość, czas, tętno i kadencję,
+   i zamienia ją w plakat dokładnie tak, jakby był to zaimportowany plik. Dane ze Stravy służą tylko do zrobienia plakatu,
+   są pokazywane tylko Tobie i aplikacja nie udostępnia ich nikomu. Tokeny logowania do Stravy są przechowywane
+   w bezpiecznej pamięci urządzenia. Ponieważ wymiana kodu autoryzacji Stravy wymaga tajnego klucza, odbywa się przez
+   małą funkcję pośredniczącą w Supabase; przekazuje ona kod i tokeny do Stravy i z powrotem, nie zapisując ich ani
+   nie logując. Możesz rozłączyć się w każdej chwili przyciskiem „Disconnect” w aplikacji, co odbiera też aplikacji
+   dostęp w Stravie, albo w ustawieniach Stravy w sekcji My Apps. Odinstalowanie aplikacji usuwa tokeny i wszystkie
+   zaimportowane aktywności. Zobacz <a href="https://www.strava.com/legal/privacy">politykę prywatności Stravy</a> oraz
+   <a href="https://supabase.com/privacy">Supabase</a>.</li>
+<li><strong>Pakiety szablonów (opcjonalne).</strong> Pakiet dodaje wyglądy plakatów od biegu, siłowni, klubu lub sklepu. Gdy go dodajesz
+   (kodem, linkiem lub kodem QR albo z Otwartych pakietów), aplikacja wysyła do projektu Supabase twórcy kod lub nazwę
+   pakietu, anonimowy identyfikator użytkownika aplikacji opisany w sekcji Zakupy oraz informację, czy telefon działa na
+   Androidzie, czy iOS. Twórca przechowuje ten zapis, aby liczyć, ile osób dodało każdy pakiet (partner widzi tylko te
+   liczby, nigdy to, kto go dodał), oraz żeby ponowne dodanie tego samego pakietu, na przykład na nowym telefonie, nie
+   zużywało kodu. Wyglądy i obrazy pakietu są potem pobierane z Supabase i przechowywane na Twoim urządzeniu. Na Androidzie,
+   przy pierwszym uruchomieniu po instalacji aplikacji ze strony pakietu, aplikacja odczytuje kod pakietu przekazany przez
+   Google Play (install referrer); nic więcej z niego nie jest używane. Aby usunąć swoje zapisy dotyczące pakietów, napisz
+   na adres kontaktowy poniżej.</li>
+</ol>
+<p>Te usługi są prowadzone przez podmioty trzecie i mogą zapisywać zapytania zgodnie z własnymi politykami:
+<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>, <a href="https://aws.amazon.com/privacy/">Amazon Web Services</a>,
+<a href="https://supabase.com/privacy">Supabase</a> oraz, jeśli korzystasz z importu, Strava.</p>
+<h2>Uprawnienia</h2>
+<ul>
+<li><strong>Internet:</strong> dla powyższych funkcji i zakupów.</li>
+<li><strong>Pamięć (tylko Android 12 i starsze):</strong> aby zapisać gotowy plakat w galerii.</li>
+<li><strong>Zdjęcia, tylko dodawanie (iPhone):</strong> aby zapisać gotowy plakat w bibliotece zdjęć. Aplikacja może dodać plakat; nie może czytać Twojej biblioteki.</li>
+</ul>
+<p>Aplikacja nie prosi o odczyt biblioteki zdjęć. Zdjęcie tła wybierasz w systemowym selektorze zdjęć, który przekazuje
+aplikacji tylko wybrane zdjęcie; na Androidzie 13 i nowszym plakat jest zapisywany bez żadnego uprawnienia.</p>
+<h2>Zakupy</h2>
+<p>Subskrypcje są sprzedawane przez Google Play na Androidzie i przez App Store na iPhonie; płatność obsługuje sklep,
+a aplikacja nigdy nie otrzymuje Twoich danych płatniczych. Aby sprawdzić, czy subskrypcja jest aktywna, aplikacja
+korzysta z RevenueCat. RevenueCat otrzymuje anonimowy identyfikator użytkownika aplikacji wygenerowany na Twoim
+urządzeniu oraz informacje o zakupie ze sklepu (produkt, daty zakupu i wygaśnięcia, kraj i walutę sklepu). Nie otrzymuje
+Twojego imienia, adresu e-mail, treningów ani zdjęć. Zobacz <a href="https://www.revenuecat.com/privacy">politykę prywatności RevenueCat</a>.</p>
+<h2>Udostępnianie</h2>
+<p>Gdy dotkniesz Udostępnij lub Zapisz, obraz plakatu trafia do wybranej aplikacji lub galerii. To, co dzieje się dalej,
+zależy od tej aplikacji. Jeśli plakat powstał z aktywności ze Stravy, udostępnienie go to Twoja decyzja; aplikacja nigdy
+niczego nie publikuje ani nie zapisuje w Stravie.</p>
+<h2>Dzieci</h2>
+<p>Aplikacja nie jest skierowana do dzieci poniżej 13 lat i świadomie nie zbiera od nich danych osobowych.</p>
+<h2>Zmiany</h2>
+<p>Jeśli ta polityka się zmieni, nowa wersja zostanie opublikowana pod tym adresem z nową datą.</p>
+<h2>Kontakt</h2>
+<p>Pytania dotyczące tej polityki: nikappservices@gmail.com</p>
+</main>
+</body>
+</html>

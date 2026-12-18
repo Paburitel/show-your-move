@@ -44,30 +44,30 @@ h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;f
 <main id="pack" hidden>
 <div class="card">
 <img id="logo" class="logo" alt="" hidden>
-<p class="eyebrow">Template pack</p>
+<p class="eyebrow" data-t="eyebrow">Template pack</p>
 <h1 id="name"></h1>
 <p id="line" class="line" hidden></p>
 <div id="chips" class="chips"></div>
 <p id="opens" class="opens" hidden></p>
-<div class="code"><strong id="code"></strong><button id="copy" class="copy" type="button">Copy code</button></div>
+<div class="code"><strong id="code"></strong><button id="copy" class="copy" type="button" data-t="copy">Copy code</button></div>
 <div class="btns">
-<a id="open" class="btn main" href="#">Open in Show Your Move</a>
-<a id="ios" class="btn alt" href="#">Download on the App Store</a>
-<a id="android" class="btn alt" href="#">Get it on Google Play</a>
+<a id="open" class="btn main" href="#" data-t="open">Open in Show Your Move</a>
+<a id="ios" class="btn alt" href="#" data-t="ios">Download on the App Store</a>
+<a id="android" class="btn alt" href="#" data-t="android">Get it on Google Play</a>
 </div>
 </div>
 <ol class="steps">
-<li>Install Show Your Move, free.</li>
-<li>Scan the QR code again, or open <strong>Account → Template packs</strong> and enter the code.</li>
-<li>Import your workout and pick one of the pack's looks.</li>
+<li data-t="step1">Install Show Your Move, free.</li>
+<li data-t="step2" data-html>Scan the QR code again, or open <strong>Account → Template packs</strong> and enter the code.</li>
+<li data-t="step3">Import your workout and pick one of the pack's looks.</li>
 </ol>
-<p class="note">The pack's looks are free. On Android the pack is added by itself when you install the app from the button above.</p>
+<p class="note" data-t="note">The pack's looks are free. On Android the pack is added by itself when you install the app from the button above.</p>
 </main>
 
 <main id="bad" hidden>
-<h1 style="margin-top:28px">This code doesn't open a pack</h1>
-<p id="badText" class="err">Check the code on your card. If it still doesn't work, the pack may have ended.</p>
-<p class="err"><a href="/">About Show Your Move</a></p>
+<h1 style="margin-top:28px" data-t="badTitle">This code doesn't open a pack</h1>
+<p id="badText" class="err" data-t="badText">Check the code on your card. If it still doesn't work, the pack may have ended.</p>
+<p class="err"><a href="/" data-t="about">About Show Your Move</a></p>
 </main>
 </div>
 <script>
@@ -81,7 +81,38 @@ h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;f
   var raw = q.get('c') || (location.pathname.match(/^\/p\/([^/]+)/) || [])[1] || '';
   var code = decodeURIComponent(raw).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 32);
   var $ = function (id) { return document.getElementById(id); };
-  function bad(text) { $('pack').hidden = true; $('bad').hidden = false; if (text) $('badText').textContent = text; document.title = 'Pack not found · Show Your Move'; }
+
+  // Polish for a browser set to Polish, English otherwise (the pack's own name and texts come from the partner)
+  var PL = (navigator.languages || [navigator.language || '']).some(function (l) { return /^pl\b/i.test(l); });
+  var T = PL ? {
+    eyebrow: 'Pakiet szablonów', copy: 'Kopiuj kod', copied: 'Skopiowano', open: 'Otwórz w Show Your Move',
+    ios: 'Pobierz z App Store', android: 'Pobierz z Google Play',
+    step1: 'Zainstaluj Show Your Move, za darmo.',
+    step2: 'Zeskanuj kod QR ponownie albo otwórz <strong>Konto → Pakiety szablonów</strong> i wpisz kod.',
+    step3: 'Zaimportuj trening i wybierz jeden z wyglądów pakietu.',
+    note: 'Wyglądy z pakietu są darmowe. Na Androidzie pakiet doda się sam, gdy zainstalujesz aplikację przyciskiem powyżej.',
+    badTitle: 'Ten kod nie otwiera pakietu', badText: 'Sprawdź kod na karcie. Jeśli nadal nie działa, pakiet mógł się zakończyć.',
+    about: 'O Show Your Move', expired: 'Ten kod wygasł. Dodane wcześniej pakiety zostają w aplikacji.',
+    opens: 'Ten pakiet będzie dostępny od #. Zainstaluj aplikację już teraz i dodaj go wtedy.', yours: 'Twój pakiet',
+    title: 'Pakiet szablonów', notFound: 'Nie znaleziono pakietu',
+    months: ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'],
+    sport: { trail: 'Trail', road: 'Bieg', ride: 'Rower', hike: 'Hiking', water: 'Woda', racket: 'Kort', swim: 'Pływanie', gym: 'Siłownia' }
+  } : {
+    copy: 'Copy code', copied: 'Copied', expired: 'This code has expired. Packs that were already added stay in the app.',
+    opens: 'This pack opens on #. Install the app now and add it then.', yours: 'Your pack',
+    title: 'Template pack', notFound: 'Pack not found',
+    months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+    sport: { trail: 'Trail', road: 'Road run', ride: 'Ride', hike: 'Hike', water: 'Paddle', racket: 'Racket', swim: 'Swim', gym: 'Gym' }
+  };
+  if (PL) {
+    document.documentElement.lang = 'pl';
+    document.title = T.title + ' · Show Your Move';
+    Array.prototype.forEach.call(document.querySelectorAll('[data-t]'), function (el) {
+      var v = T[el.getAttribute('data-t')];
+      if (v) { if (el.hasAttribute('data-html')) el.innerHTML = v; else el.textContent = v; }
+    });
+  }
+  function bad(text) { $('pack').hidden = true; $('bad').hidden = false; if (text) $('badText').textContent = text; document.title = T.notFound + ' · Show Your Move'; }
   if (code.length < 4) { bad(); return; }
 
   $('code').textContent = code;
@@ -93,24 +124,24 @@ h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;f
   if (/iPhone|iPad|iPod/.test(ua)) $('android').hidden = true;
   else if (/Android/.test(ua)) $('ios').hidden = true;
   $('copy').addEventListener('click', function () {
-    var done = function () { $('copy').textContent = 'Copied'; setTimeout(function () { $('copy').textContent = 'Copy code'; }, 1600); };
+    var done = function () { $('copy').textContent = T.copied; setTimeout(function () { $('copy').textContent = T.copy; }, 1600); };
     if (navigator.clipboard) navigator.clipboard.writeText(code).then(done, function () {}); else done();
   });
 
-  var SPORT = { trail: 'Trail', road: 'Road run', ride: 'Ride', hike: 'Hike', water: 'Paddle', racket: 'Racket', swim: 'Swim', gym: 'Gym' };
+  var SPORT = T.sport;
   fetch(API + '?code=' + encodeURIComponent(code)).then(function (r) {
     return r.json().then(function (j) { return { ok: r.ok, status: r.status, j: j }; });
   }).then(function (res) {
     if (!res.ok || !res.j.pack) {
-      bad(res.status === 410 ? 'This code has expired. Packs that were already added stay in the app.' : null);
+      bad(res.status === 410 ? T.expired : null);
       return;
     }
     var p = res.j.pack;
     $('name').textContent = p.name;
     if (res.j.opens) {
       // not open yet: install now, add the pack from that day
-      var d = new Date(res.j.opens), M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-      $('opens').textContent = 'This pack opens on ' + d.getDate() + ' ' + M[d.getMonth()] + ' ' + d.getFullYear() + '. Install the app now and add it then.';
+      var d = new Date(res.j.opens);
+      $('opens').textContent = T.opens.replace('#', d.getDate() + ' ' + T.months[d.getMonth()] + ' ' + d.getFullYear());
       $('opens').hidden = false;
     }
     document.title = p.name + ' · Show Your Move';
@@ -122,7 +153,7 @@ h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;f
     $('pack').hidden = false;
   }).catch(function () {
     // offline or the server is down: the code and the buttons still work
-    $('name').textContent = 'Your pack';
+    $('name').textContent = T.yours;
     $('pack').hidden = false;
   });
 })();
