@@ -21,6 +21,7 @@ a:focus-visible,button:focus-visible{outline:3px solid #d2ff45;outline-offset:3p
 .eyebrow{margin:18px 0 0;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#6b6f65}
 h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(36px,9vw,52px);line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
 .line{margin:10px 0 0;font-size:17px;color:#565a50}
+.opens{margin:14px 0 0;padding:10px 14px;border-radius:12px;background:#f3e6c4;color:#5a4410;font-size:15px;line-height:1.4}
 .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
 .chip{padding:6px 14px;border-radius:999px;border:1px solid #dfddd3;background:#f3f1e9;font-size:14px;font-weight:500}
 .code{margin-top:26px;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
@@ -47,6 +48,7 @@ h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;f
 <h1 id="name"></h1>
 <p id="line" class="line" hidden></p>
 <div id="chips" class="chips"></div>
+<p id="opens" class="opens" hidden></p>
 <div class="code"><strong id="code"></strong><button id="copy" class="copy" type="button">Copy code</button></div>
 <div class="btns">
 <a id="open" class="btn main" href="#">Open in Show Your Move</a>
@@ -105,6 +107,12 @@ h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;f
     }
     var p = res.j.pack;
     $('name').textContent = p.name;
+    if (res.j.opens) {
+      // not open yet: install now, add the pack from that day
+      var d = new Date(res.j.opens), M = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      $('opens').textContent = 'This pack opens on ' + d.getDate() + ' ' + M[d.getMonth()] + ' ' + d.getFullYear() + '. Install the app now and add it then.';
+      $('opens').hidden = false;
+    }
     document.title = p.name + ' · Show Your Move';
     var ev = p.event || {};
     var line = [ev.tagline, ev.date].filter(Boolean).join(' · ') || (p.partner && p.partner.name) || '';
