@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://showyourmove.app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/pl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/"/>
+  </url>
+  <url><loc>https://showyourmove.app/privacy/</loc></url>
+  <url><loc>https://showyourmove.app/privacy/pl/</loc></url>
+</urlset>
