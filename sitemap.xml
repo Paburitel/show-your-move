@@ -12,7 +12,34 @@
   </url>
   <url><loc>https://showyourmove.app/privacy/</loc></url>
   <url><loc>https://showyourmove.app/privacy/pl/</loc></url>
-  <url><loc>https://showyourmove.app/gpx-to-poster/</loc></url>
-  <url><loc>https://showyourmove.app/strava-poster/</loc></url>
-  <url><loc>https://showyourmove.app/trail-race-poster/</loc></url>
+  <url>
+    <loc>https://showyourmove.app/gpx-to-poster/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/gpx-to-poster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/plakat-z-gpx/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/pl/plakat-z-gpx/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/gpx-to-poster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/plakat-z-gpx/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/strava-poster/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/strava-poster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/plakat-ze-stravy/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/pl/plakat-ze-stravy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/strava-poster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/plakat-ze-stravy/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/trail-race-poster/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/trail-race-poster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/plakat-z-biegu-gorskiego/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/pl/plakat-z-biegu-gorskiego/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/trail-race-poster/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/plakat-z-biegu-gorskiego/"/>
+  </url>
 </urlset>
