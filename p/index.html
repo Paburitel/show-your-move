@@ -9,6 +9,18 @@
 <link rel="icon" href="/img/icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap">
+<script>
+  // iPhone: Safari's own banner knows whether the app is installed ("Open" or "View") and hands the pack link to it
+  (function () {
+    var m = location.pathname.match(/^\/p\/([^/]+)/), c = new URLSearchParams(location.search).get('c') || (m && m[1]) || '';
+    c = c.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 32);
+    if (c.length < 4) return;
+    var t = document.createElement('meta');
+    t.name = 'apple-itunes-app';
+    t.content = 'app-id=6840032823, app-argument=https://showyourmove.app/p/' + c;
+    document.head.appendChild(t);
+  })();
+</script>
 <style>
 body{margin:0;font-family:'DM Sans',system-ui,sans-serif;background:#f3f1e9;color:#20231f}
 a{color:#4e5e50}
@@ -51,17 +63,17 @@ h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;f
 <p id="opens" class="opens" hidden></p>
 <div class="code"><strong id="code"></strong><button id="copy" class="copy" type="button" data-t="copy">Copy code</button></div>
 <div class="btns">
-<a id="open" class="btn main" href="#" data-t="open">Open in Show Your Move</a>
+<a id="open" class="btn main" href="#" data-t="open">Add to Show Your Move</a>
 <a id="ios" class="btn alt" href="#" data-t="ios">Download on the App Store</a>
 <a id="android" class="btn alt" href="#" data-t="android">Get it on Google Play</a>
 </div>
 </div>
 <ol class="steps">
 <li data-t="step1">Install Show Your Move, free.</li>
-<li data-t="step2" data-html>Scan the QR code again, or open <strong>Account → Template packs</strong> and enter the code.</li>
+<li id="step2" data-t="step2" data-html>Scan the QR code again, or open <strong>Account → Template packs</strong> and enter the code.</li>
 <li data-t="step3">Import your workout and pick one of the pack's looks.</li>
 </ol>
-<p class="note" data-t="note">The pack's looks are free. On Android the pack is added by itself when you install the app from the button above.</p>
+<p id="note" class="note" data-t="note">The pack's looks are free.</p>
 </main>
 
 <main id="bad" hidden>
@@ -85,12 +97,15 @@ h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;f
   // Polish for a browser set to Polish, English otherwise (the pack's own name and texts come from the partner)
   var PL = (navigator.languages || [navigator.language || '']).some(function (l) { return /^pl\b/i.test(l); });
   var T = PL ? {
-    eyebrow: 'Pakiet szablonów', copy: 'Kopiuj kod', copied: 'Skopiowano', open: 'Otwórz w Show Your Move',
+    eyebrow: 'Pakiet szablonów', copy: 'Kopiuj kod', copied: 'Skopiowano', open: 'Dodaj do Show Your Move', openIos: 'Mam już aplikację',
     ios: 'Pobierz z App Store', android: 'Pobierz z Google Play',
     step1: 'Zainstaluj Show Your Move, za darmo.',
     step2: 'Zeskanuj kod QR ponownie albo otwórz <strong>Konto → Pakiety szablonów</strong> i wpisz kod.',
     step3: 'Zaimportuj trening i wybierz jeden z wyglądów pakietu.',
-    note: 'Wyglądy z pakietu są darmowe. Na Androidzie pakiet doda się sam, gdy zainstalujesz aplikację przyciskiem powyżej.',
+    note: 'Wyglądy z pakietu są darmowe.',
+    noteAndroid: 'Nie masz aplikacji? Przycisk otworzy Google Play, a pakiet doda się sam przy pierwszym uruchomieniu. Wyglądy z pakietu są darmowe.',
+    step2Android: 'Otwórz aplikację: pakiet doda się sam. Jeśli nie, zeskanuj kod QR ponownie.',
+    step2Ios: 'Wróć na tę stronę i dotknij „Mam już aplikację” albo zeskanuj kod QR ponownie.',
     badTitle: 'Ten kod nie otwiera pakietu', badText: 'Sprawdź kod na karcie. Jeśli nadal nie działa, pakiet mógł się zakończyć.',
     about: 'O Show Your Move', expired: 'Ten kod wygasł. Dodane wcześniej pakiety zostają w aplikacji.',
     opens: 'Ten pakiet będzie dostępny od #. Zainstaluj aplikację już teraz i dodaj go wtedy.', yours: 'Twój pakiet',
@@ -98,6 +113,10 @@ h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;f
     months: ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'],
     sport: { trail: 'Trail', road: 'Bieg', ride: 'Rower', hike: 'Hiking', water: 'Woda', racket: 'Kort', swim: 'Pływanie', gym: 'Siłownia' }
   } : {
+    openIos: 'I have the app',
+    noteAndroid: "No app yet? The button opens Google Play, and the pack is added by itself when you first open the app. The pack's looks are free.",
+    step2Android: 'Open the app: the pack is added by itself. If not, scan the QR code again.',
+    step2Ios: 'Come back to this page and tap “I have the app”, or scan the QR code again.',
     copy: 'Copy code', copied: 'Copied', expired: 'This code has expired. Packs that were already added stay in the app.',
     opens: 'This pack opens on #. Install the app now and add it then.', yours: 'Your pack',
     title: 'Template pack', notFound: 'Pack not found',
@@ -116,13 +135,30 @@ h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;f
   if (code.length < 4) { bad(); return; }
 
   $('code').textContent = code;
+  var play = PLAY + '&referrer=' + encodeURIComponent('pack=' + code);
   $('open').href = 'showyourmove://pack/' + code;
   $('ios').href = APP_STORE;
-  $('android').href = PLAY + '&referrer=' + encodeURIComponent('pack=' + code);
-  // the phone's own store first
+  $('android').href = play;
+  // A page can't ask whether the app is installed, and showyourmove:// does nothing without it. So:
   var ua = navigator.userAgent || '';
-  if (/iPhone|iPad|iPod/.test(ua)) $('android').hidden = true;
-  else if (/Android/.test(ua)) $('ios').hidden = true;
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (/Android/.test(ua)) {
+    // the browser opens the app, or Google Play when there is none (the referrer adds the pack after the install)
+    $('open').href = 'intent://pack/' + code + '#Intent;scheme=showyourmove;package=com.paburitel.howyoumove;S.browser_fallback_url=' + encodeURIComponent(play) + ';end';
+    $('ios').hidden = true;
+    $('note').textContent = T.noteAndroid;
+    $('step2').textContent = T.step2Android;
+  } else if (ios) {
+    // an iPhone with the app opens it straight from the QR code: whoever sees this page most likely needs the store
+    $('android').hidden = true;
+    $('ios').className = 'btn main';
+    $('open').className = 'btn alt';
+    $('open').textContent = T.openIos;
+    $('open').parentNode.appendChild($('open'));
+    $('step2').textContent = T.step2Ios;
+  } else {
+    $('open').hidden = true; // a computer: there is no app to open
+  }
   $('copy').addEventListener('click', function () {
     var done = function () { $('copy').textContent = T.copied; setTimeout(function () { $('copy').textContent = T.copy; }, 1600); };
     if (navigator.clipboard) navigator.clipboard.writeText(code).then(done, function () {}); else done();
@@ -143,6 +179,7 @@ h1{margin:8px 0 0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;f
       var d = new Date(res.j.opens);
       $('opens').textContent = T.opens.replace('#', d.getDate() + ' ' + T.months[d.getMonth()] + ' ' + d.getFullYear());
       $('opens').hidden = false;
+      $('note').hidden = true; // it can't be added at the first start yet
     }
     document.title = p.name + ' · Show Your Move';
     var ev = p.event || {};
