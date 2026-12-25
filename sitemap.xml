@@ -42,4 +42,22 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/trail-race-poster/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/plakat-z-biegu-gorskiego/"/>
   </url>
+  <url>
+    <loc>https://showyourmove.app/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/partners/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/partners/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://showyourmove.app/ru/partners/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/pl/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/partners/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/partners/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://showyourmove.app/ru/partners/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/ru/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/partners/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/partners/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://showyourmove.app/ru/partners/"/>
+  </url>
 </urlset>
