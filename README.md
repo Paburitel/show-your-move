@@ -6,5 +6,5 @@ Website of the Show Your Move app, served by GitHub Pages at https://showyourmov
 - `privacy/index.html` and `privacy-policy.html`: privacy policy; `privacy/pl/index.html`: the Polish one. The sources are `docs/privacy-policy.md` and `docs/privacy-policy-pl.md` in the app repository; build with `python3 tools/store/policy_html.py` (output in `docs/site/`).
 - `p/`: the template pack page (`/p/<CODE>`, via `404.html`); English, or Polish for a browser set to Polish.
 - A browser set to Polish opening `/` goes to `/pl/`, unless its visitor picked English with the language link.
-- `partners/`, `pl/partners/`, `ru/partners/`: the page for partners about template packs (English, Polish, Russian); images and link previews in `partners/img/`. The three pages share their styles and markup: change all three.
+- `partners/`, `pl/partners/`, `uk/partners/`, `be/partners/`, `ru/partners/`: the page for partners about template packs (English, Polish, Ukrainian, Belarusian, Russian); images and link previews (`og-<lang>.jpg`) in `partners/img/`. The five pages share their styles and markup: change all five, and keep their language links and hreflang lists in step.
 - `landing/`: redirects from the old preview address.
