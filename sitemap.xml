@@ -46,18 +46,40 @@
     <loc>https://showyourmove.app/partners/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/partners/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/partners/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://showyourmove.app/uk/partners/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://showyourmove.app/be/partners/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://showyourmove.app/ru/partners/"/>
   </url>
   <url>
     <loc>https://showyourmove.app/pl/partners/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/partners/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/partners/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://showyourmove.app/uk/partners/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://showyourmove.app/be/partners/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://showyourmove.app/ru/partners/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/uk/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/partners/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/partners/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://showyourmove.app/uk/partners/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://showyourmove.app/be/partners/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://showyourmove.app/ru/partners/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/be/partners/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/partners/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/partners/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://showyourmove.app/uk/partners/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://showyourmove.app/be/partners/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://showyourmove.app/ru/partners/"/>
   </url>
   <url>
     <loc>https://showyourmove.app/ru/partners/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/partners/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/partners/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://showyourmove.app/uk/partners/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://showyourmove.app/be/partners/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://showyourmove.app/ru/partners/"/>
   </url>
 </urlset>
