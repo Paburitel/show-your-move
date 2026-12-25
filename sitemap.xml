@@ -4,11 +4,29 @@
     <loc>https://showyourmove.app/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://showyourmove.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://showyourmove.app/be/"/>
   </url>
   <url>
     <loc>https://showyourmove.app/pl/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://showyourmove.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://showyourmove.app/be/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/uk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://showyourmove.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://showyourmove.app/be/"/>
+  </url>
+  <url>
+    <loc>https://showyourmove.app/be/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://showyourmove.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://showyourmove.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="be" href="https://showyourmove.app/be/"/>
   </url>
   <url><loc>https://showyourmove.app/privacy/</loc></url>
   <url><loc>https://showyourmove.app/privacy/pl/</loc></url>

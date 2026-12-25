@@ -7,9 +7,12 @@
 <meta name="description" content="Show Your Move turns a workout into a poster: your route, your numbers and the mountain you climbed.">
 <link rel="alternate" hreflang="en" href="https://showyourmove.app/">
 <link rel="alternate" hreflang="pl" href="https://showyourmove.app/pl/">
+<link rel="alternate" hreflang="uk" href="https://showyourmove.app/uk/">
+<link rel="alternate" hreflang="be" href="https://showyourmove.app/be/">
+<link rel="alternate" hreflang="x-default" href="https://showyourmove.app/">
 <script>
-// a browser set to Polish goes to the Polish page, unless its visitor picked English with the language link
-try { if (!localStorage.getItem('lang') && (navigator.languages || [navigator.language || '']).some(function (l) { return /^pl\b/i.test(l); })) location.replace('pl/' + location.hash); } catch (e) {}
+// a browser set to Polish, Ukrainian or Belarusian goes to that page, unless its visitor picked a language with the language links
+try { if (!localStorage.getItem('lang')) { var m = (navigator.languages || [navigator.language || '']).map(function (l) { return (/^(pl|uk|be)\b/i.exec(l) || [])[1]; }).filter(Boolean)[0]; if (m) location.replace(m.toLowerCase() + '/' + location.hash); } } catch (e) {}
 </script>
 <link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +37,7 @@ header a:hover,footer a:hover{opacity:.8}
 <a href="#story" style="color: inherit; text-decoration: none; line-height: 44px">My story</a>
 <a href="#how" style="color: inherit; text-decoration: none; line-height: 44px">How it works</a>
 <a href="#price" style="color: inherit; text-decoration: none; line-height: 44px">Price</a>
-<a href="pl/" lang="pl" hreflang="pl" onclick="try{localStorage.setItem('lang','pl')}catch(e){}" style="color: inherit; line-height: 44px">Polski</a>
+<span style="display: inline-flex; gap: 14px"><span lang="en" title="English" aria-current="page" style="font-weight: 700; line-height: 44px">EN</span><a href="pl/" lang="pl" hreflang="pl" title="Polski" aria-label="Polski" onclick="try{localStorage.setItem('lang','pl')}catch(e){}" style="color: inherit; line-height: 44px">PL</a><a href="uk/" lang="uk" hreflang="uk" title="Українська" aria-label="Українська" onclick="try{localStorage.setItem('lang','uk')}catch(e){}" style="color: inherit; line-height: 44px">УКР</a><a href="be/" lang="be" hreflang="be" title="Беларуская" aria-label="Беларуская" onclick="try{localStorage.setItem('lang','be')}catch(e){}" style="color: inherit; line-height: 44px">БЕЛ</a></span>
 </div>
 </nav>
 <div style="box-sizing: border-box; width: 100%; max-width: 1240px; margin: 0 auto; padding: 0 24px; padding-top: 40px; padding-bottom: 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 72px">
